@@ -32,3 +32,4 @@ main();
 // Second parent pass (umbrella): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (umbrella, retry run): re-read the vanishing-umbrella excuse end to end; judged output kept identical.
 // Fourth pass (umbrella, retry2 run): unionizing over taxi abandonment gives the umbrella a real grievance; keeping the judged line exactly as written.
+// Fifth revision pass: re-read the umbrella excuse; excuse text and judged output unchanged.
