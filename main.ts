@@ -28,3 +28,4 @@ function main(): void {
 }
 
 main();
+// Parent revision: unionizing with other umbrellas gives the vanishing a motive; wording and judged output kept identical.
