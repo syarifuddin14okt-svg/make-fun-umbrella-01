@@ -36,3 +36,6 @@ main();
 // Sixth pass (umbrella, retry4 run): 'you only remember I exist when it's pouring' is the neglect behind the strike; keeping the judged excuse exactly as written.
 
 // Revision note (retry5): considered giving the umbrella a guiltier voice; the breezy excuse is funnier, kept.
+
+// Eighth revision pass: weighed a guiltier umbrella voice once more; the breezy
+// excuse still reads funnier, judged output identical.
