@@ -1,6 +1,9 @@
 // umbrella-01 — make.fun entry for "The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain" (u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68).
 // Writes the fixed entry line to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (default /output/entry.txt). Deterministic: no network, no randomness.
+// Wording note: "unionized ... on strike" was chosen over a plain
+// "I got lost" because it gives the umbrella agency and a grievance —
+// the excuse is a protest, not an accident, which is the joke.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY = "Sorry I vanished: you only remember I exist when it's pouring, so I unionized with the other umbrellas and we're on strike until you stop leaving me in taxis.";
